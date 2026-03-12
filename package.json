@@ -1,11 +1,11 @@
 {
-  "name": "@ubie-oss/slack-mcp-server",
+  "name": "@iflow-mcp/ubie-oss-slack-mcp-server",
   "version": "0.1.4",
   "description": "A Slack MCP server",
   "main": "dist/index.js",
   "type": "module",
   "bin": {
-    "slack-mcp-server": "dist/index.js"
+    "iflow-mcp-ubie-oss-slack-mcp-server": "dist/index.js"
   },
   "scripts": {
     "dev": "node --import ./ts-node-loader.js src/index.ts",
